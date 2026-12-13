@@ -8,7 +8,7 @@
 
 ![stars](https://img.shields.io/github/stars/erick-hj010/muse-memory-system?style=flat-square&cacheSeconds=60)
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.1.0-green?style=flat-square)
+![version](https://img.shields.io/badge/version-v0.2.0-green?style=flat-square)
 ![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
 
 </div>
@@ -28,6 +28,17 @@ npx skills add erick-hj010/muse-memory-system
 彼女が既存の記憶を棚卸しし、四層へ移行し、トリガー索引を作り、
 予算と档位を聞き、5〜8場面の想起テストを通して初めて導入完了です。
 あなたは判断だけ。
+
+## まず前提：Muse には元々記憶システムがある
+
+長期記憶、日次記録、トピックファイル、人物/グループページ、
+アラインメント合成は毎日バックグラウンドで維持され、
+記憶検索と忘却フローもある。このスキルは**平行する記憶を新設しない**。
+内蔵にない四つだけを補う：トリガー式エントリと注入予算、
+状態変数台帳、近場リマインダー、想起验收と点検。
+同じ事実は一箇所だけ：本体は内蔵層、スキル層はポインタ・
+トリガー・増分のみ。二重書きとドリフトを防ぐ。
+導入の第一歩は内蔵記憶の点検レポート、移行は増分だけを運ぶ。
 
 ## なぜロールプレイクライアントから借りるのか
 

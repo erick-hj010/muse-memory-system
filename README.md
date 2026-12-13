@@ -8,7 +8,7 @@
 
 ![stars](https://img.shields.io/github/stars/erick-hj010/muse-memory-system?style=flat-square&cacheSeconds=60)
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.1.0-green?style=flat-square)
+![version](https://img.shields.io/badge/version-v0.2.0-green?style=flat-square)
 ![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
 
 </div>
@@ -52,6 +52,16 @@ World Info 把设定拆成条目，关键词命中才注入，恒要用的设常
 | 作者注释 @depth | 近场提醒 | 带过期条件，任务结束自动撤 |
 | 变量宏 / 状态栏 | 状态变量台账 | 单源维护，引用不复制 |
 | 向量存储召回 | 语义召回层 | 结果标出处，不冒充亲口事实 |
+
+## 先说清：Muse 本来就有记忆系统
+
+长期记忆、每日记录、话题文件、人物/群组页、对齐合成，
+后台每天自动维护，还有记忆搜索和忘记流程。
+这套技能**不另建一套平行记忆**，只补自带没有的四件：
+触发式条目与注入预算、状态变量台账、近场提醒、召回验收与体检。
+同一事实只存一处：本体在自带层，技能层只存指针、触发词与增量，
+防双写漂移。落地第一步是盘点自带记忆出体检报告，
+迁移只搬增量、不搬家。
 
 ## 四层结构
 

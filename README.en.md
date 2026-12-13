@@ -8,7 +8,7 @@
 
 ![stars](https://img.shields.io/github/stars/erick-hj010/muse-memory-system?style=flat-square&cacheSeconds=60)
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.1.0-green?style=flat-square)
+![version](https://img.shields.io/badge/version-v0.2.0-green?style=flat-square)
 ![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
 
 </div>
@@ -26,6 +26,18 @@ Then say one sentence:
 > Set up the memory system step by step: inventory my current memory first, ask me one decision at a time, and act after I confirm.
 
 She inventories existing memory, migrates it into four layers, builds a trigger index, asks your budget and tier, then runs 5–8 recall test scenes. It only counts as landed when recall is accurate. You only make decisions.
+
+## First: Muse already has a memory system
+
+Long-term memory, daily records, topic files, people/group pages and
+alignment synthesis are maintained daily in the background, with memory
+search and a forget flow. This skill does **not** build a parallel memory;
+it only adds four things the built-in system lacks: triggered entries with
+an injection budget, a state-variable ledger, near-field reminders, and
+recall acceptance plus audits. One fact lives in one place: the body stays
+in the built-in layer, the skill layer keeps pointers, triggers and deltas
+only — no double-writing, no drift. Setup starts with an audit report of
+the built-in memory; migration moves deltas, not the furniture.
 
 ## Why borrow from roleplay clients
 
