@@ -1,5 +1,9 @@
 <div align="center">
 
+**兼容补强层**：不替代 Muse 自带记忆系统，在它上面补触发与预算，
+让聊天更顺畅、调用技能更快、不总忘事。
+
+
 中文 | [English](README.en.md) | [日本語](README.ja.md)
 
 # Muse 记忆系统
@@ -8,7 +12,7 @@
 
 ![stars](https://img.shields.io/github/stars/erick-hj010/muse-memory-system?style=flat-square&cacheSeconds=60)
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.2.0-green?style=flat-square)
+![version](https://img.shields.io/badge/version-v0.2.1-green?style=flat-square)
 ![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
 
 </div>

@@ -1,5 +1,10 @@
 <div align="center">
 
+**A compatibility layer, not a replacement**: it sits on top of Muse's
+built-in memory, adding triggers and budgets — smoother chats, faster
+skill invocation, fewer forgotten things.
+
+
 [中文](README.md) | English | [日本語](README.ja.md)
 
 # Muse Memory System
@@ -8,7 +13,7 @@
 
 ![stars](https://img.shields.io/github/stars/erick-hj010/muse-memory-system?style=flat-square&cacheSeconds=60)
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.2.0-green?style=flat-square)
+![version](https://img.shields.io/badge/version-v0.2.1-green?style=flat-square)
 ![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
 
 </div>

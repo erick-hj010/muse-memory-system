@@ -1,5 +1,10 @@
 <div align="center">
 
+**互換補強レイヤー**：Muse 内蔵の記憶システムを置き換えず、
+その上にトリガーと予算を補う。会話が滑らかに、スキル呼び出しが速く、
+忘れ物が減る。
+
+
 [中文](README.md) | [English](README.en.md) | 日本語
 
 # Muse メモリーシステム
@@ -8,7 +13,7 @@
 
 ![stars](https://img.shields.io/github/stars/erick-hj010/muse-memory-system?style=flat-square&cacheSeconds=60)
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.2.0-green?style=flat-square)
+![version](https://img.shields.io/badge/version-v0.2.1-green?style=flat-square)
 ![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
 
 </div>
