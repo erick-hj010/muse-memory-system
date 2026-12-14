@@ -11,11 +11,6 @@ skill invocation, fewer forgotten things.
 
 **Memory without stuffing the whole context: constants always on, people and projects recalled on mention, history compressed into episode summaries, numbers kept in a state ledger.**
 
-![stars](https://img.shields.io/github/stars/erick-hj010/muse-memory-system?style=flat-square&cacheSeconds=60)
-![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.2.1-green?style=flat-square)
-![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
-
 </div>
 
 > This page is AI-translated and author-reviewed. The skill itself (SKILL.md) is in Chinese; your Muse can read it and report back in your language.
@@ -99,18 +94,14 @@ Experience-based defaults; she asks at setup, tune by feel.
 
 ## Relation to the main guide
 
-[Muse Self-Guide](https://github.com/erick-hj010/muse-self-guide) includes basic layered memory. This repo is the memory specialist edition: triggers, budgets, summaries, variables, and recall acceptance on top. It stacks onto the guide or stands alone. Other skill-capable agents can use it too — swap the name.
+Muse Self-Guide includes basic layered memory. This repository is the memory specialist edition: triggers, budgets, summaries, variables, and recall acceptance on top. It stacks onto the guide or stands alone. Other skill-capable agents can use it too — swap the name.
 
 ## Sources borrowed from
 
 Mechanisms only, no copied text:
 
-- SillyTavern docs: [World Info](https://docs.sillytavern.app/usage/core-concepts/worldinfo/) ·
-  [Author's Note](https://docs.sillytavern.app/usage/core-concepts/authors-note/) ·
-  [Summarize](https://docs.sillytavern.app/extensions/summarize/) ·
-  [Chat Vectorization](https://docs.sillytavern.app/extensions/chat-vectorization/)
-- Tavo docs: [Lore Book](https://docs.tavoai.dev/en/guides/lore-book/) ·
-  [Long Memory](https://docs.tavoai.dev/en/guides/long-memory/)
+- SillyTavern docs: World Info, Author's Note, Summarize, Chat Vectorization.
+- Tavo docs: Lore Book, Long Memory.
 
 ## Repository structure
 

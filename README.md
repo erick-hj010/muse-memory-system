@@ -10,18 +10,11 @@
 
 **记忆不全量塞上下文：常驻恒注入，人物项目提到才调，流水压成摘要，数字进变量台账。**
 
-![stars](https://img.shields.io/github/stars/erick-hj010/muse-memory-system?style=flat-square&cacheSeconds=60)
-![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.2.1-green?style=flat-square)
-![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
-
 </div>
 
 ## 安装
 
-```bash
-npx skills add erick-hj010/muse-memory-system
-```
+使用你所用技能管理器支持的安装方式，从本技能仓库安装。
 
 装好对她说一句：
 
@@ -87,7 +80,7 @@ World Info 把设定拆成条目，关键词命中才注入，恒要用的设常
 | 轻档 | ≤800 字 | ≤1500 字 | 每日一条 | 每月 |
 | 重档 | ≤1500 字 | ≤3000 字 | 每 N 轮一条 | 每周 |
 
-经验默认值，落地时她会问你，按体感调。
+经验默认值，落地时她会逐个决定问你（预算档位、摘要节奏、体检节奏一次只问一个），按体感调。注意：重档常驻 ≤1500 字是技能层常驻索引总量；CLI 的 P0 校验固定 800 字不随档位变，重档只是可把 `boot --max-chars` 调高到 1500。
 
 ## 写入校准与安全边界
 
@@ -110,16 +103,21 @@ World Info 把设定拆成条目，关键词命中才注入，恒要用的设常
 
 只借机制，不搬原文：
 
-- SillyTavern 官方文档：[World Info](https://docs.sillytavern.app/usage/core-concepts/worldinfo/) ·
-  [Author's Note](https://docs.sillytavern.app/usage/core-concepts/authors-note/) ·
-  [Summarize](https://docs.sillytavern.app/extensions/summarize/) ·
-  [Chat Vectorization](https://docs.sillytavern.app/extensions/chat-vectorization/)
-- Tavo 官方文档：[Lore Book](https://docs.tavoai.dev/en/guides/lore-book/) ·
-  [Long Memory](https://docs.tavoai.dev/en/guides/long-memory/)
+- SillyTavern 官方文档：World Info、Author's Note、Summarize、Chat Vectorization。
+- Tavo 官方文档：Lore Book、Long Memory。
+
+## v0.3 命令与验证边界
+
+v0.3 提供纯标准库 `scripts/memory_ctl.py`，维护原生记忆文件的增量索引：指针、触发词、别名、排除词、变量、提醒与事件。事实正文仍留在 Muse 原生文件。所有命令必须显式带 `--root <原生记忆根>`（与技能安装位置、cwd 无关）；索引未初始化时明确报错，不返回空结果。新会话通过 `boot` 装载有界索引；记忆问题通过 `recall` 检索，零命中或指针失效时按 `references/memory-ctl.md` 回退到宿主 `muse.memory_search`。状态默认 inferred，`state set` 默认 supersede 同 (entity, key) 旧值，冲突只来自 `--coexist` 的未裁决并存值且必须核实；`confirmed` 是协议自律（`--confirm` 为模型自报），实现只校验 source/pointer 文件存在。平台 forget 确认后再执行 `forget-sync`。
+
+本仓单元测试与离线 benchmark 只验证 CLI 行为。它们不证明真实 Muse 宿主的协议遵循、原生搜索消融、平台遗忘或后台任务安全；真实宿主 7 天 / 至少 50 轮试点尚未执行，离线通过不等于试点通过。
 
 ## 仓库结构
 
 ```text
+scripts/memory_ctl.py     v0.3 增量索引与状态治理 CLI
+tests/test_memory_ctl.py  v0.3 核心单元测试（标准库）
+references/memory-ctl.md  CLI 参数与输出接口
 SKILL.md                  给 Muse 的执行手册
 references/
   entry-template.md           条目模板（常驻/触发）
@@ -133,6 +131,7 @@ README.md / README.en.md / README.ja.md
 CHANGELOG.md
 LICENSE (MIT)
 ```
+
 
 ## License
 

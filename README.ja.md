@@ -11,11 +11,6 @@
 
 **記憶を全部コンテキストに詰めない：常駐は常時注入、人物とプロジェクトは言及された時だけ想起、履歴はエピソード要約に圧縮、数字は状態台帳へ。**
 
-![stars](https://img.shields.io/github/stars/erick-hj010/muse-memory-system?style=flat-square&cacheSeconds=60)
-![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.2.1-green?style=flat-square)
-![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
-
 </div>
 
 > 本ページはAI翻訳・作者校正です。スキル本体（SKILL.md）は中国語で、あなたのMuseは読んであなたの言語で報告できます。
@@ -107,7 +102,7 @@ SillyTavernのWorld Infoは設定をエントリに分け、キーワード一�
 
 ## 本体ガイドとの関係
 
-[Muse 自用指南](https://github.com/erick-hj010/muse-self-guide)には
+[Muse 自用指南]には
 記憶の層分け基礎版が入っています。本リポジトリは記憶特化の深版で、
 トリガー・予算・要約・変数・想起验收を上乗せします。
 本体に重ねても、単独でも使えます。他のスキル対応エージェントも可。
@@ -116,12 +111,8 @@ SillyTavernのWorld Infoは設定をエントリに分け、キーワード一�
 
 仕組みのみ、原文は転載しません：
 
-- SillyTavern公式：[World Info](https://docs.sillytavern.app/usage/core-concepts/worldinfo/) ·
-  [Author's Note](https://docs.sillytavern.app/usage/core-concepts/authors-note/) ·
-  [Summarize](https://docs.sillytavern.app/extensions/summarize/) ·
-  [Chat Vectorization](https://docs.sillytavern.app/extensions/chat-vectorization/)
-- Tavo公式：[Lore Book](https://docs.tavoai.dev/en/guides/lore-book/) ·
-  [Long Memory](https://docs.tavoai.dev/en/guides/long-memory/)
+- SillyTavern公式：World Info、Author's Note、Summarize、Chat Vectorization。
+- Tavo公式：Lore Book、Long Memory。
 
 ## リポジトリ構成
 
